@@ -1,0 +1,38 @@
+=====================================================================
+GENERAL CHEMISTRY II LAB MANUAL — SPOKEN EDITION
+=====================================================================
+
+Title: General Chemistry II Lab Manual (CHM 141)
+Author: Vincent P. Hradil, PhD, Triton College
+Publisher: LibreTexts
+License: Creative Commons Attribution 4.0 International
+(CC BY 4.0). This spoken edition is an accessibility conversion of
+the printed book, shareable under the same license. Section 13.1,
+Vernier LabQuest 3 Instructions, was printed without a declared
+license; this edition does not reproduce it — in its place, at its
+own place in the book, a spoken note says that the section is not
+reproduced and why. Every other section is carried in full.
+
+Corrections and feedback: If you find an error in the spoken text,
+please report it by email to izzy_adtc@yahoo.com so it can be
+corrected in a future release.
+
+HOW THIS EDITION WORKS. The whole printed book is spoken in 78
+sections, in book order: 457 parts joined into the sections listed
+in FINAL_MANIFEST.csv. Print pages 2 to 181 carry audio inside
+their sections. Print page 1, the print cover, carries no audio;
+it is noted in the player at its place and accounted in
+PRINT_PAGES_WITHOUT_AUDIO.md. The two container sections, Front
+Matter and Back Matter, carry no print pages of their own; their
+sections stand in the player in book order.
+
+THE PLAYER. Open index.html or Play-a-Section.html in any
+browser — they work offline, straight from the file. Each player
+entry begins with the print pages its section covers and carries
+the section title. The search box finds any print page or unit in
+this edition: type a print page number and the section covering
+it plays; type a page range, such as "10 to 15", and the sections
+covering those pages play back-to-back in order; type a unit
+name and its first section plays. A status line names the
+section now playing. Total running time: 5.24 hours
+(18868.3 seconds).
